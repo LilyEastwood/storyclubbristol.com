@@ -1,0 +1,12 @@
+[build]
+  publish = "."
+
+[[redirects]]
+  from = "/story-club"
+  to = "/"
+  status = 301
+
+[[redirects]]
+  from = "/story-club/*"
+  to = "/:splat"
+  status = 301
