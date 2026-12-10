@@ -865,6 +865,12 @@ img { display: block; max-width: 100%; }
     color: var(--text-muted);
     margin-bottom: 0.75rem;
   }
+  .sc-vacancy-actions {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 0.6rem;
+    margin-top: 1.1rem;
+  }
   .sc-workshop-desc {
     font-size: 0.92rem;
     color: var(--text);
