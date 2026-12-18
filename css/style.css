@@ -844,6 +844,7 @@ img { display: block; max-width: 100%; }
   .sc-workshop-card:nth-child(1) { border-color: var(--sc-pink); background: var(--sc-pink-lt); }
   .sc-workshop-card:nth-child(2) { border-color: var(--sc-yellow); background: var(--sc-yellow-lt); }
   .sc-workshop-card:nth-child(3) { border-color: var(--sc-green); background: var(--sc-green-lt); }
+  .sc-workshop-card:nth-child(4) { border-color: var(--sc-blue); background: var(--sc-blue-lt); }
   .sc-workshop-card h2 {
     font-family: var(--font-head);
     font-size: 1.25rem;
